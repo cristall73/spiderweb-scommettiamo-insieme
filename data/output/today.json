@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:02:25+01:00",
+  "generated_at": "2026-12-03T13:43:28+01:00",
   "date": "2026-12-03",
   "source": "Calendario e quote API-Football; storico Football-Data; modello SpiderWeb",
   "mode": "observed_odds",
@@ -18,7 +18,7 @@
     "latest_result": "2026-11-30",
     "source": "Football-Data current-season results"
   },
-  "fixtures_count": 4,
+  "fixtures_count": 10,
   "api_football_fixtures_count": 0,
   "popular_fixtures_count": 1,
   "eligible_history_count": 1,
@@ -28,9 +28,9 @@
   "active_rules": 5,
   "shortlist": [
     {
-      "event_id": "fdio-1024220124",
+      "event_id": "wc26-eng.1-401878749",
       "country": "England",
-      "league": "Premier League",
+      "league": "English Premier League",
       "home_team": "Tottenham Hotspur",
       "away_team": "Fulham",
       "time": "21:00",
@@ -51,7 +51,7 @@
       "system_bets": 0,
       "score": 0.53261,
       "retail_extra": false,
-      "calendar_source": "Footballdata.io",
+      "calendar_source": "worldcup26.ir",
       "needs_bookmaker_check": true,
       "source": "Probabilita SpiderWeb + margine prudenziale; quota minima da verificare",
       "market_floor": 0.68,
@@ -60,9 +60,9 @@
       "analysis_only": true
     },
     {
-      "event_id": "fdio-1024220124",
+      "event_id": "wc26-eng.1-401878749",
       "country": "England",
-      "league": "Premier League",
+      "league": "English Premier League",
       "home_team": "Tottenham Hotspur",
       "away_team": "Fulham",
       "time": "21:00",
@@ -83,7 +83,7 @@
       "system_bets": 0,
       "score": 0.40603,
       "retail_extra": false,
-      "calendar_source": "Footballdata.io",
+      "calendar_source": "worldcup26.ir",
       "needs_bookmaker_check": true,
       "source": "Probabilita SpiderWeb + margine prudenziale; quota minima da verificare",
       "market_floor": 0.68,
@@ -92,9 +92,9 @@
       "analysis_only": true
     },
     {
-      "event_id": "fdio-1024220124",
+      "event_id": "wc26-eng.1-401878749",
       "country": "England",
-      "league": "Premier League",
+      "league": "English Premier League",
       "home_team": "Tottenham Hotspur",
       "away_team": "Fulham",
       "time": "21:00",
@@ -115,7 +115,7 @@
       "system_bets": 0,
       "score": 0.31136,
       "retail_extra": false,
-      "calendar_source": "Footballdata.io",
+      "calendar_source": "worldcup26.ir",
       "needs_bookmaker_check": true,
       "source": "Probabilita SpiderWeb + margine prudenziale; quota minima da verificare",
       "market_floor": 0.68,
@@ -124,9 +124,9 @@
       "analysis_only": true
     },
     {
-      "event_id": "fdio-1024220124",
+      "event_id": "wc26-eng.1-401878749",
       "country": "England",
-      "league": "Premier League",
+      "league": "English Premier League",
       "home_team": "Tottenham Hotspur",
       "away_team": "Fulham",
       "time": "21:00",
@@ -147,7 +147,7 @@
       "system_bets": 0,
       "score": 0.23121,
       "retail_extra": false,
-      "calendar_source": "Footballdata.io",
+      "calendar_source": "worldcup26.ir",
       "needs_bookmaker_check": true,
       "source": "Probabilita SpiderWeb + margine prudenziale; quota minima da verificare",
       "market_floor": 0.68,
@@ -156,9 +156,9 @@
       "analysis_only": true
     },
     {
-      "event_id": "fdio-1024220124",
+      "event_id": "wc26-eng.1-401878749",
       "country": "England",
-      "league": "Premier League",
+      "league": "English Premier League",
       "home_team": "Tottenham Hotspur",
       "away_team": "Fulham",
       "time": "21:00",
@@ -183,9 +183,9 @@
       "analysis_only": true
     },
     {
-      "event_id": "fdio-1024220124",
+      "event_id": "wc26-eng.1-401878749",
       "country": "England",
-      "league": "Premier League",
+      "league": "English Premier League",
       "home_team": "Tottenham Hotspur",
       "away_team": "Fulham",
       "time": "21:00",
@@ -206,7 +206,7 @@
       "system_bets": 0,
       "score": 0.14555,
       "retail_extra": false,
-      "calendar_source": "Footballdata.io",
+      "calendar_source": "worldcup26.ir",
       "needs_bookmaker_check": true,
       "source": "Probabilita SpiderWeb + margine prudenziale; quota minima da verificare",
       "market_floor": 0.55,
@@ -218,11 +218,11 @@
   "priced_shortlist": [],
   "calendar": [
     {
-      "event_id": "fdio-1024220124",
+      "event_id": "wc26-eng.1-401878749",
       "api_league_id": null,
       "api_season": null,
       "country": "England",
-      "league": "Premier League",
+      "league": "English Premier League",
       "canonical_league": "England Premier League",
       "home_team": "Tottenham Hotspur",
       "away_team": "Fulham",
@@ -231,7 +231,7 @@
       "popularity": 0,
       "markets": [],
       "odds_available": false,
-      "calendar_source": "Footballdata.io",
+      "calendar_source": "worldcup26.ir",
       "retail_extra": false,
       "model_supported": true
     }

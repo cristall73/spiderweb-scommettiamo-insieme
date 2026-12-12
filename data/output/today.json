@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:30:27+01:00",
+  "generated_at": "2026-12-12T08:17:41+01:00",
   "date": "2026-12-12",
   "source": "Calendario e quote API-Football; storico Football-Data; modello SpiderWeb",
   "mode": "observed_odds",
@@ -18,7 +18,7 @@
     "latest_result": "2026-12-09",
     "source": "Football-Data current-season results"
   },
-  "fixtures_count": 53,
+  "fixtures_count": 50,
   "api_football_fixtures_count": 0,
   "popular_fixtures_count": 23,
   "eligible_history_count": 21,

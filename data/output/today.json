@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T12:45:24+01:00",
-  "date": "2026-12-15",
+  "generated_at": "2026-12-16T03:15:00+01:00",
+  "date": "2026-12-16",
   "source": "Calendario e quote API-Football; storico Football-Data; modello SpiderWeb",
   "mode": "observed_odds",
   "selection_diagnostics": {
@@ -11,14 +11,14 @@
     "tickets_available": 0
   },
   "history_refresh": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "season": "2627",
     "refreshed_leagues": 0,
     "failed_leagues": [],
     "latest_result": "2026-12-09",
     "source": "Football-Data current-season results"
   },
-  "fixtures_count": 16,
+  "fixtures_count": 6,
   "api_football_fixtures_count": 0,
   "popular_fixtures_count": 0,
   "eligible_history_count": 0,

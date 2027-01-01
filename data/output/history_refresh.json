@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "season": "2627",
-  "refreshed_leagues": 0,
+  "refreshed_leagues": 2,
   "failed_leagues": [],
-  "latest_result": "2026-12-28",
+  "latest_result": "2026-12-30",
   "source": "Football-Data current-season results"
 }
